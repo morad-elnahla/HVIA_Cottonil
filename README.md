@@ -1,8 +1,11 @@
-<div align="center">
+# Cottonil BI · Retail analytics in Arabic
 
-<img src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=40&pause=1000&color=5EEAB0&center=true&vCenter=true&width=700&lines=Cottonil+BI+%F0%9F%93%8A;Arabic+Business+Intelligence;AI-Powered+%C2%B7+Evidence+First" alt="Cottonil BI" />
+A manager can compare two branches and ask **“طيب والربح في نفس الفترة؟”** (*What about profit over the same period?*). The assistant keeps the selected branches and dates. Python calculates the figures across **1.14 million sales records** before the model explains them.
 
-<br/>
+**[View the dashboard preview](https://morad-elnahla.github.io/#cottonil)** · [Open dashboard](https://cotonil.streamlit.app/) · [Metric calculations](src/metrics.py) · [Portfolio](https://morad-elnahla.github.io/)
+
+<details>
+<summary>Technology and test snapshot</summary>
 
 ![Python](https://img.shields.io/badge/Python-3.13-5EEAB0?style=for-the-badge&logo=python&logoColor=black&labelColor=0a0c10)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Live-5EEAB0?style=for-the-badge&logo=streamlit&logoColor=black&labelColor=0a0c10)
@@ -10,24 +13,14 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Charts-5EEAB0?style=for-the-badge&logo=plotly&logoColor=black&labelColor=0a0c10)
 ![Groq](https://img.shields.io/badge/Groq-AI_Assistant-5EEAB0?style=for-the-badge&labelColor=0a0c10)
 
-<br/>
-
-> **From business records to measurable decisions — in Arabic.**
-> Every number is calculated locally. AI explains — it never invents figures.
-
-<br/>
-
 | 📄 Pages | 📈 Backtest Origins | ✅ Tests Passed | 🌐 Interface |
 |:---:|:---:|:---:|:---:|
 | **9** | **12** | **260** | **Arabic · RTL** |
 
 <br/>
 
-**[🚀 Try the Live Demo →](https://cotonil.streamlit.app/)**
+</details>
 
-<br/>
-
-</div>
 
 ---
 
