@@ -2,7 +2,7 @@
 
 A manager can compare two branches and ask **“طيب والربح في نفس الفترة؟”** (*What about profit over the same period?*). The assistant keeps the selected branches and dates. Python calculates the figures across **1.14 million sales records** before the model explains them.
 
-**[View the dashboard preview](https://morad-elnahla.github.io/#cottonil)** · [Open dashboard](https://cotonil.streamlit.app/) · [Metric calculations](src/metrics.py) · [Portfolio](https://morad-elnahla.github.io/)
+**[Dashboard](photo/1.png)** · [Metric calculations](src/metrics.py) · [Conversation test](tests/test_assistant_regression.py#L106-L114) · [Test guide](tests/README.md)
 
 <details>
 <summary>Technology and test snapshot</summary>
@@ -26,7 +26,7 @@ A manager can compare two branches and ask **“طيب والربح في نفس 
 
 ## ✦ Screenshots
 
-[![Dashboard](photo/1.png)](https://cotonil.streamlit.app/)
+![Arabic retail dashboard with branch sales, profit margins and stock alerts](photo/1.png)
 
 ---
 
@@ -106,6 +106,14 @@ streamlit run app.py
 ```
 
 Open **http://localhost:8501**
+
+### Check an Arabic follow-up
+
+Run the [offline regression suite](tests/README.md) from the project root. It checks whether the assistant keeps the period when a manager asks about profit and changes the branch when they switch cities.
+
+```bash
+python -m pytest tests/test_assistant_regression.py -q
+```
 
 **Rebuild data (optional):**
 ```bash
